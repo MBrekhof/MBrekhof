@@ -60,6 +60,7 @@ Netherlands-based .NET developer pushing DevExpress XAF to its limits with AI. E
 
 | Repo | Updated | Description |
 |---|---|---|
+| **[XafSideBar](https://github.com/MBrekhof/XafSideBar)** | 2026-12-25 | Multi-level XAF Blazor navigation: DxSideBar icon strip plus tree, driven by the Application Model and role rights |
 | **[XafGantt](https://github.com/MBrekhof/XafGantt)** | 2026-11-18 | Veto.Gantt as an XAF Blazor list editor |
 | **[MailMergeTree](https://github.com/MBrekhof/MailMergeTree)** | 2026-11-18 | Hierarchical merge-field picker for the XAF Office Module mail-merge template editor (WinForms + Blazor) |
 | **[XafStateless](https://github.com/MBrekhof/XafStateless)** | 2026-11-07 | End users define versioned workflows as data in XAF, run on the Stateless state machine, with per-state field locks and a diagram generated from the running definition |
